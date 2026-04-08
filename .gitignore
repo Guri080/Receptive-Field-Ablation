@@ -1,0 +1,10 @@
+/__pycache__/
+/data/
+boundary_vs_interior.png
+.ipynb_checkpoints/
+data_vis.ipynb
+gradcam_results/
+
+
+
+
